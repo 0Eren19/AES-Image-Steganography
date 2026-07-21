@@ -24,6 +24,58 @@ A desktop application developed in Python that securely encrypts text using AES 
 
 ## Screenshots
 
+### 1. Main Application Window
+
+![Main Window](screenshots/1.main-window.png)
+
+---
+
+### 2. Browse Image
+
+![Browse Image](screenshots/2.browse-image.png)
+
+---
+
+### 3. Image Selected
+
+![Image Selected](screenshots/3.image-selected.png)
+
+---
+
+### 4. Encoding Successful
+
+![Encoding Successful](screenshots/4.encode-success.png)
+
+---
+
+### 5. Generated Encoded Image
+
+![Output Folder](screenshots/5.output-folder.png)
+
+---
+
+### 6. Select Encoded Image for Decoding
+
+![Encoded Image](screenshots/6.encoded-image-selected.png)
+
+---
+
+### 7. Enter Password
+
+![Password](screenshots/7.decode-password.png)
+
+---
+
+### 8. Message Successfully Recovered
+
+![Decode Success](screenshots/8.decode-success.png)
+
+---
+
+### 9. Recovered Secret Message
+
+![Recovered Message](screenshots/9.recovered-message.png)
+
 ## Future Enhancements
 
 ## Author
